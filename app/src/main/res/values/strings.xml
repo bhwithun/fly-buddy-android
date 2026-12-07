@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fly Buddy</string>
+    <string name="widget_name">Fly Buddy</string>
+    <string name="widget_description">Departure, arrival, and the arrival gate for the watched flight.</string>
+</resources>
